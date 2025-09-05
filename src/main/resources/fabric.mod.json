@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "rjlib",
+  "version": "${version}",
+  "name": "rjlibe",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/rjlib/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.rj.client.ClientSetupEvent"
+    ],
+    "main": [
+      "net.rj.rjlib"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
